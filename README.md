@@ -4,6 +4,8 @@
 
 - **公開プロフィールページ（GitHub Pages）**: https://shunpei1130.github.io/profile/
 - **法人サイト**: [MAORA株式会社（マオラ）](https://www.maora.co.jp/)
+- **X (Twitter)**: [@kiiibrah](https://x.com/kiiibrah)
+- **Facebook**: [長谷川 峻平](https://www.facebook.com/profile.php?id=61563309974801)
 - **note**: [Mobby-モビー（@mobby_sh）](https://note.com/mobby_sh)
 
 ---

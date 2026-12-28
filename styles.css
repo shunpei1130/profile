@@ -1592,8 +1592,16 @@ button {
 
 .link-strip {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 12px;
+}
+
+.link-chip--third {
+  grid-column: span 2;
+}
+
+.link-chip--half {
+  grid-column: span 3;
 }
 
 .link-chip {
@@ -1759,6 +1767,11 @@ button {
   .contact-grid,
   .link-strip {
     grid-template-columns: 1fr;
+  }
+
+  .link-chip--third,
+  .link-chip--half {
+    grid-column: auto;
   }
 
   .etymology-note {
