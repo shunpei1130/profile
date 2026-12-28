@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>長谷川 峻平（Shunpei Hasegawa）｜公式プロフィール</title>
+  <meta name="description" content="長谷川 峻平（Shunpei Hasegawa）の公式紹介ページ。東京理科大学卒業、日系コンサルティングファーム勤務、MAORA株式会社 Co-Founder・新規事業開発責任者 兼 AI戦略責任者。2020年頃からLLM論文を追い、AIを駆使してプロダクト開発・システム開発・営業・マーケティングを一貫して一人で推進しています。" />
+  <meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)" />
+
+  <!-- OGP / Social -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:site_name" content="Shunpei Hasegawa" />
+  <meta property="og:title" content="長谷川 峻平（Shunpei Hasegawa）｜公式プロフィール" />
+  <meta property="og:description" content="MAORA株式会社 Co-Founder（新規事業開発責任者 兼 AI戦略責任者）／ 個人開発者（屋号：モビー）。2020年頃からLLM論文を追い、AIを駆使して開発・営業・マーケティングを一貫実行。" />
+  <meta property="og:url" content="https://shunpei1130.github.io/profile/" />
+  <meta property="og:image" content="https://shunpei1130.github.io/profile/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="長谷川 峻平（Shunpei Hasegawa）｜公式プロフィール" />
+  <meta name="twitter:description" content="MAORA株式会社 Co-Founder・新規事業開発責任者 兼 AI戦略責任者。AIを駆使した開発・営業・マーケの一貫実行で、人間の根源的欲求に向き合うサービスをつくっています。" />
+  <meta name="twitter:image" content="https://shunpei1130.github.io/profile/og-image.png" />
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="canonical" href="https://shunpei1130.github.io/profile/" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+JP:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Prevent flash of wrong theme -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('profile-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "長谷川 峻平",
+    "alternateName": ["Shunpei Hasegawa", "Mobby-モビー"],
+    "url": "https://shunpei1130.github.io/profile/",
+    "jobTitle": "Co-Founder / 新規事業開発責任者 兼 AI戦略責任者",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "東京理科大学"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "MAORA株式会社",
+      "url": "https://www.maora.co.jp/"
+    },
+    "knowsAbout": [
+      "Large Language Models (LLM)",
+      "AI Strategy",
+      "Product Development",
+      "Business Automation",
+      "Growth & Marketing"
+    ],
+    "sameAs": [
+      "https://github.com/shunpei1130",
+      "https://note.com/mobby_sh",
+      "https://www.maora.co.jp/",
+      "https://www.mobby.online/",
+      "https://matsuru.mobby.online/",
+      "https://oshi-ponte.com/",
+      "https://kokorodayori.jp/"
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- Subtle architectural ambient light -->
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-glow ambient-glow--warm"></span>
+    <span class="ambient-glow ambient-glow--cool"></span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="長谷川 峻平 トップへ">
+        <span class="brand-mark" aria-hidden="true">SH</span>
+        <span class="brand-text">
+          <span class="brand-name">Shunpei Hasegawa</span>
+          <span class="brand-sub">Official Profile</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="ページ内ナビゲーション">
+        <a href="#philosophy">思想</a>
+        <a href="#ai">AI実装力</a>
+        <a href="#company">法人</a>
+        <a href="#services">サービス</a>
+        <a href="#career">経歴</a>
+        <a href="#writing">note</a>
+        <a href="#contact">連絡先</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="外観テーマを切り替え" title="ライト／ダーク切替">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="メニューを開く">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="モバイルナビゲーション" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#philosophy">01 思想とものづくりの軸</a>
+        <a href="#ai">02 AI研究と一気通貫の実装力</a>
+        <a href="#company">03 共同設立法人（MAORA）</a>
+        <a href="#services">04 運営・開発サービス</a>
+        <a href="#trust">05 サービス運営の約束</a>
+        <a href="#career">06 経歴</a>
+        <a href="#writing">07 note・思考の記録</a>
+        <a href="#contact">08 お問い合わせ・公式リンク</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main reveal">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            MAORA Inc. Co-Founder &nbsp;/&nbsp; AI &amp; New Business
+          </p>
+
+          <h1 class="hero-name">
+            <span class="hero-name-ja">長谷川 峻平</span>
+            <span class="hero-name-en">Shunpei Hasegawa</span>
+          </h1>
+
+          <p class="hero-tagline">
+            便利さだけで終わらない、<br />
+            人の「好き」と「間」に向き合うサービスをつくる。
+          </p>
+
+          <p class="hero-lead">
+            東京理科大学在学中に営業代行会社を起業したのち、「もっと本質的に意味のある価値をつくりたい」という問いから一度事業を畳み、ものづくりの道へ。2020年ごろからLLMに関する論文を読み込み、現在はAIを駆使してプロダクト開発・システム開発・営業・マーケティングのすべてを一人で推進しています。2026年に大学を卒業して日系コンサルティングファームへ入社し、同年MAORA株式会社を共同設立。新規事業開発責任者 兼 AI戦略責任者として、法人・個人の両輪でサービスを届けています。
+          </p>
+
+          <div class="hero-cta">
+            <a href="#services" class="btn btn-primary">
+              運営・開発サービスを見る
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#ai" class="btn btn-secondary">
+              AI・実装力を見る
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="https://note.com/mobby_sh" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              noteを読む
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Verified Identity Card -->
+        <aside class="identity-card reveal" aria-label="基本プロフィール">
+          <div class="identity-head">
+            <div class="identity-monogram" aria-hidden="true">SH</div>
+            <div>
+              <p class="identity-label">VERIFIED PROFILE</p>
+              <p class="identity-subname">長谷川 峻平 ／ 屋号：モビー</p>
+            </div>
+          </div>
+
+          <dl class="identity-list">
+            <div class="identity-row">
+              <dt>所属・役職</dt>
+              <dd>
+                <a href="https://www.maora.co.jp/" target="_blank" rel="noopener noreferrer" class="inline-link">MAORA株式会社</a> Co-Founder<br />
+                新規事業開発責任者 兼 AI戦略責任者<br />
+                日系コンサルティングファーム勤務
+              </dd>
+            </div>
+            <div class="identity-row">
+              <dt>学歴</dt>
+              <dd>東京理科大学 卒業（2026年3月）</dd>
+            </div>
+            <div class="identity-row">
+              <dt>専門・強み</dt>
+              <dd>LLM研究（2020年〜）・AI駆動開発<br />開発 / 営業 / マーケの一貫実行・自動化</dd>
+            </div>
+            <div class="identity-row">
+              <dt>運営サービス</dt>
+              <dd><span class="nowrap">OshiPonte</span> / <span class="nowrap">こころの占い便り</span> / <span class="nowrap">matsuru</span> / <span class="nowrap">モビー診断</span></dd>
+            </div>
+            <div class="identity-row">
+              <dt>公式アカウント</dt>
+              <dd class="identity-links">
+                <a href="https://note.com/mobby_sh" target="_blank" rel="noopener noreferrer">note ↗</a>
+                <a href="https://www.maora.co.jp/" target="_blank" rel="noopener noreferrer">MAORA ↗</a>
+                <a href="https://github.com/shunpei1130" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </dd>
+            </div>
+          </dl>
+
+          <p class="identity-foot">
+            このページは、私が企画・開発・運営に関わる各サービスの公式紹介ページとして公開しています。
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 Philosophy -->
+    <section class="section" id="philosophy">
+      <div class="container section-layout">
+        <header class="section-aside reveal">
+          <span class="section-num">01</span>
+          <p class="section-en">Philosophy</p>
+          <h2 class="section-title">思想と<br />ものづくりの軸</h2>
+          <p class="section-desc">
+            noteで綴ってきた思考をもとに、サービスをつくるうえで変わらない判断軸をまとめています。
+          </p>
+        </header>
+
+        <div class="section-body">
+          <blockquote class="manifesto reveal">
+            <p class="manifesto-text">
+              「便利だから」「売れそうだから」という理由だけで、ものはつくらない。<br />
+              AIによって機能や情報の価値が下がっていく時代だからこそ、人が誰かを好きになり、つながり、自分の意味を感じられる体験を誠実に設計したい。
+            </p>
+            <footer class="manifesto-cite">
+              — <a href="https://note.com/mobby_sh" target="_blank" rel="noopener noreferrer">note「Mobby-モビー」</a>の記録より要約
+            </footer>
+          </blockquote>
+
+          <div class="pillar-grid">
+            <article class="pillar-card reveal">
+              <span class="pillar-index">01</span>
+              <h3 class="pillar-title">「なぜ？」を起点に、恥ずかしくないものをつくる</h3>
+              <p class="pillar-body">
+                コンセプトが1mmでもズレるならつくらない、10年後に見返しても胸を張れるものだけを出す。学生時代の起業を一度畳み、「本当に意味のあること」を問い直した経験が、すべてのプロダクト設計の出発点になっています。
+              </p>
+            </article>
+
+            <article class="pillar-card reveal">
+              <span class="pillar-index">02</span>
+              <h3 class="pillar-title">AI時代にも残る「人間の根源的欲求」に向き合う</h3>
+              <p class="pillar-body">
+                AIやロボットが情報処理や労働を代替し、単に便利なだけのサービスがコモディティ化しても、承認・帰属・アイデンティティ・記憶・「誰かを応援したい」という想いは消えません。むしろ、その価値はこれから相対的に大きくなると考えています。
+              </p>
+            </article>
+
+            <article class="pillar-card reveal">
+              <span class="pillar-index">03</span>
+              <h3 class="pillar-title">感情を売るのではなく、守って循環させる</h3>
+              <p class="pillar-body">
+                人の深い想いを扱う領域だからこそ、孤独や承認欲求を煽る設計は選びません。住所非公開の中継、運営による確認、広告や追跡を置かない安心設計を通じて、想いが無理なく届き、健全に循環するインフラを目指しています。
+              </p>
+            </article>
+
+            <article class="pillar-card reveal">
+              <span class="pillar-index">04</span>
+              <h3 class="pillar-title">消費で終わらせず、「体験の密度」と記録を残す</h3>
+              <p class="pillar-body">
+                思い出は量ではなく密度。タイムラインで流れてしまう言葉を手紙として届けたり、写真に写っていないひと言を飾って残したりすることで、単なる消費ではない「自分もその物語にいた」という実感を形にします。
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 AI & Execution -->
+    <section class="section section--tinted" id="ai">
+      <div class="container section-layout">
+        <header class="section-aside reveal">
+          <span class="section-num">02</span>
+          <p class="section-en">AI &amp; Execution</p>
+          <h2 class="section-title">AI研究と<br />一気通貫の実装力</h2>
+          <p class="section-desc">
+            2020年ごろからのLLM論文の継続的なインプットを土台に、AIを駆使した開発・事業推進を実践しています。
+          </p>
+        </header>
+
+        <div class="section-body">
+          <div class="ai-lead-card reveal">
+            <div class="ai-lead-top">
+              <p class="ai-kicker">LLM RESEARCH SINCE ~2020 &nbsp;×&nbsp; AI-NATIVE SOLO EXECUTION</p>
+              <h3 class="ai-lead-title">プロダクト開発・システム開発・営業・マーケティングを、AIを駆使してすべて一人で完結させる。</h3>
+              <p class="ai-lead-text">
+                2020年ごろからLLM（大規模言語モデル）に関する論文を読み込むことにはまり、モデルの進化やエージェント・インターフェースの変化を継続的に追ってきました。AIを単なる補助ツールではなく「事業の実行基盤」として組み込むことで、企画・プロダクト開発・システム開発から営業・マーケティングまでを一気通貫で高速に回しています。
+              </p>
+            </div>
+
+            <div class="ai-domains" aria-label="AIを駆使して一貫実行している領域">
+              <div class="ai-domain-item">
+                <span class="ai-domain-num">01</span>
+                <span class="ai-domain-name">プロダクト開発</span>
+                <span class="ai-domain-sub">企画・UI設計<br />Web / iOS実装</span>
+              </div>
+              <div class="ai-domain-item">
+                <span class="ai-domain-num">02</span>
+                <span class="ai-domain-name">システム開発</span>
+                <span class="ai-domain-sub">業務基盤の構築<br />AI自動化ツール開発</span>
+              </div>
+              <div class="ai-domain-item">
+                <span class="ai-domain-num">03</span>
+                <span class="ai-domain-name">営業</span>
+                <span class="ai-domain-sub">開拓・アプローチの<br />自動化設計</span>
+              </div>
+              <div class="ai-domain-item">
+                <span class="ai-domain-num">04</span>
+                <span class="ai-domain-name">マーケティング</span>
+                <span class="ai-domain-sub">SNS運用・発信<br />ワークフロー構築</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ai-systems-block">
+            <p class="subblock-label reveal">IN-HOUSE AUTOMATION SYSTEMS — 自社開発・実戦活用している自動化システム</p>
+            <div class="system-grid">
+              <article class="system-card reveal">
+                <div class="system-head">
+                  <span class="badge badge--org">独自開発・運用中</span>
+                  <span class="system-code">SALES AUTOMATION</span>
+                </div>
+                <h3 class="system-title">営業全自動システム</h3>
+                <p class="system-desc">
+                  学生時代の営業代行の現場経験とLLM活用を組み合わせ、営業プロセスを自動化するシステムを自ら設計・開発。少人数・個人体制でも継続的に開拓と事業検証を回せる仕組みとして実戦投入しています。
+                </p>
+              </article>
+
+              <article class="system-card reveal">
+                <div class="system-head">
+                  <span class="badge badge--org">独自開発・運用中</span>
+                  <span class="system-code">SNS GROWTH AUTOMATION</span>
+                </div>
+                <h3 class="system-title">TikTok運用全自動システム</h3>
+                <p class="system-desc">
+                  コンシューマー向けサービスの認知拡大・検証に向けて、TikTokの運用プロセスを自動化するシステムを独自開発して活用。プロダクトづくりと並行して、持続可能なマーケティング導線を内製しています。
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Company -->
+    <section class="section" id="company">
+      <div class="container section-layout">
+        <header class="section-aside reveal">
+          <span class="section-num">03</span>
+          <p class="section-en">Company</p>
+          <h2 class="section-title">共同設立法人</h2>
+          <p class="section-desc">
+            法人として取り組む事業と、担っている役割・理念について。
+          </p>
+        </header>
+
+        <div class="section-body">
+          <article class="company-card reveal">
+            <div class="company-top">
+              <div>
+                <p class="company-badge">CO-FOUNDED IN 2026 &nbsp;·&nbsp; 新規事業開発責任者 兼 AI戦略責任者</p>
+                <h3 class="company-name">MAORA株式会社<span>（マオラ）</span></h3>
+                <p class="company-catch">可能性は、「間」にある。— Possibility Lives Between.</p>
+              </div>
+              <a href="https://www.maora.co.jp/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                公式サイトを見る <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="company-etymology" aria-label="社名の由来">
+              <div class="etymology-item">
+                <span class="etymology-latin">MA</span>
+                <span class="etymology-ja">間</span>
+              </div>
+              <span class="etymology-times" aria-hidden="true">×</span>
+              <div class="etymology-item">
+                <span class="etymology-latin">ORA</span>
+                <span class="etymology-ja">起点</span>
+              </div>
+              <p class="etymology-note">
+                人と人、企業と顧客、オンラインとリアル。まだつながっていないものの「あいだ」に新しい価値の起点をつくり、推し活・手紙・AI・SaaS・コンサルティングまで領域を越えて事業を展開しています。
+              </p>
+            </div>
+
+            <div class="company-mv">
+              <div class="mv-box">
+                <p class="mv-label">Mission</p>
+                <p class="mv-text">間に眠る可能性を、価値へ変える。</p>
+              </div>
+              <div class="mv-box">
+                <p class="mv-label">Vision</p>
+                <p class="mv-text">まだ名前のない価値が、次々と生まれる社会をつくる。</p>
+              </div>
+            </div>
+
+            <dl class="company-meta">
+              <div>
+                <dt>設立</dt>
+                <dd>2026年10月1日</dd>
+              </div>
+              <div>
+                <dt>担当・役職</dt>
+                <dd>Co-Founder ／ 新規事業開発責任者 兼 AI戦略責任者</dd>
+              </div>
+              <div>
+                <dt>所在地</dt>
+                <dd>東京都千代田区内神田1-9-12 J.NODE 内神田5階</dd>
+              </div>
+              <div>
+                <dt>代表者</dt>
+                <dd>代表取締役社長 渋谷 尚</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Services -->
+    <section class="section section--tinted" id="services">
+      <div class="container section-layout">
+        <header class="section-aside reveal">
+          <span class="section-num">04</span>
+          <p class="section-en">Services &amp; Products</p>
+          <h2 class="section-title">運営・開発<br />サービス</h2>
+          <p class="section-desc">
+            MAORA株式会社および個人（屋号：<span class="nowrap">モビー</span>）として企画・開発・運営している主なサービスです。
+          </p>
+        </header>
+
+        <div class="section-body">
+          <div class="filter-bar reveal" role="tablist" aria-label="運営主体で絞り込む">
+            <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">
+              すべて <span class="pill-count">4</span>
+            </button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="maora">
+              MAORA株式会社 <span class="pill-count">2</span>
+            </button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="personal">
+              個人運営（屋号：モビー） <span class="pill-count">2</span>
+            </button>
+          </div>
+
+          <div class="service-grid" id="service-grid">
+            <!-- OshiPonte -->
+            <article class="service-card reveal" data-category="maora">
+              <div class="service-accent service-accent--ponte" aria-hidden="true"></div>
+              <div class="service-head">
+                <div class="service-badges">
+                  <span class="badge badge--org">MAORA株式会社 運営</span>
+                  <span class="badge badge--live"><span class="status-dot"></span>公開中</span>
+                </div>
+              </div>
+
+              <h3 class="service-title">OshiPonte（推しポンテ）</h3>
+              <p class="service-tagline">応援の気持ちを、安全に手紙で届けるファンレター基盤</p>
+              <p class="service-desc">
+                ファンもクリエイターもお互いの住所を公開せずに、温度のあるファンレターを届けられるサービスです。受付・内容確認・配送を運営が仲介して安全性を支えるほか、YouTube・Instagram・X・TikTokの発信を1ページにまとめるクリエイタープロフィール機能も提供しています。
+              </p>
+
+              <ul class="tag-list" aria-label="主な特徴">
+                <li>住所非公開</li>
+                <li>運営審査・配送仲介</li>
+                <li>SNS統合プロフィール</li>
+              </ul>
+
+              <div class="service-footer">
+                <a href="https://oshi-ponte.com/" target="_blank" rel="noopener noreferrer" class="service-link">
+                  公式サイトを見る <span aria-hidden="true">↗</span>
+                </a>
+                <span class="service-domain">oshi-ponte.com</span>
+              </div>
+            </article>
+
+            <!-- こころの占い便り -->
+            <article class="service-card reveal" data-category="maora">
+              <div class="service-accent service-accent--kokoro" aria-hidden="true"></div>
+              <div class="service-head">
+                <div class="service-badges">
+                  <span class="badge badge--org">MAORA株式会社 運営</span>
+                  <span class="badge badge--live"><span class="status-dot"></span>公開中</span>
+                </div>
+              </div>
+
+              <h3 class="service-title">こころの占い便り</h3>
+              <p class="service-tagline">うまく話せなくても、占ってもらえる。直筆の手紙占い</p>
+              <p class="service-desc">
+                電話や対面ではなく、自分のペースで書き直しながら綴った相談の手紙に対し、占い師から直筆・手書きのお返事が届く占いサービスです。運営を通じてやり取りを行うため、相談者の本名や住所が占い師に伝わることなく安心して利用できます。
+              </p>
+
+              <ul class="tag-list" aria-label="主な特徴">
+                <li>手書きの鑑定結果</li>
+                <li>住所非公開・運営中継</li>
+                <li>非対面・自分のペースで相談</li>
+              </ul>
+
+              <div class="service-footer">
+                <a href="https://kokorodayori.jp/" target="_blank" rel="noopener noreferrer" class="service-link">
+                  公式サイトを見る <span aria-hidden="true">↗</span>
+                </a>
+                <span class="service-domain">kokorodayori.jp</span>
+              </div>
+            </article>
+
+            <!-- matsuru -->
+            <article class="service-card reveal" data-category="personal">
+              <div class="service-accent service-accent--matsuru" aria-hidden="true"></div>
+              <div class="service-head">
+                <div class="service-badges">
+                  <span class="badge badge--personal">個人運営（屋号：モビー）</span>
+                  <span class="badge badge--prep"><span class="status-dot status-dot--prep"></span>App Store 公開準備中</span>
+                </div>
+              </div>
+
+              <h3 class="service-title">matsuru（マツル）</h3>
+              <p class="service-tagline">推しを、祀る。思い出を自分だけの祭壇に飾るアプリ</p>
+              <p class="service-desc">
+                ライブやチェキ、手紙、推し活にかけた時間と金額を記録し、気に入った写真をホーム画面に並べて自分だけの「祭壇」をつくれるiPhone向けアプリです。写真が増えるほど装飾が育つデザインや年ごとの保管機能を備え、広告なし・追跡なし・金額の非表示機能などプライバシーにも徹底配慮しています。
+              </p>
+
+              <ul class="tag-list" aria-label="主な特徴">
+                <li>iPhoneアプリ</li>
+                <li>広告・追跡なし</li>
+                <li>金額非表示・年別アーカイブ</li>
+              </ul>
+
+              <div class="service-footer">
+                <a href="https://matsuru.mobby.online/" target="_blank" rel="noopener noreferrer" class="service-link">
+                  公式サイトを見る <span aria-hidden="true">↗</span>
+                </a>
+                <span class="service-domain">matsuru.mobby.online</span>
+              </div>
+            </article>
+
+            <!-- モビー診断 -->
+            <article class="service-card reveal" data-category="personal">
+              <div class="service-accent service-accent--mobby" aria-hidden="true"></div>
+              <div class="service-head">
+                <div class="service-badges">
+                  <span class="badge badge--personal">個人運営（屋号：モビー）</span>
+                  <span class="badge badge--live"><span class="status-dot"></span>公開中</span>
+                </div>
+              </div>
+
+              <h3 class="service-title">モビー診断｜Mobby（モビー）</h3>
+              <p class="service-tagline">5つの性格診断と、もびりんと暮らす3Dの街</p>
+              <p class="service-desc">
+                学校・メンヘラ・推し活・恋愛・夜職をテーマにした5つの診断コンテンツと、キャラクター「もびりん」と暮らす3Dの街を楽しめるWebエンタメプラットフォームです。個人開発の屋号「モビー」の原点として、遊び心と体験設計の実験を続けています。
+              </p>
+
+              <ul class="tag-list" aria-label="主な特徴">
+                <li>5つの性格・特徴診断</li>
+                <li>3Dインタラクティブ空間</li>
+                <li>Webエンタメ</li>
+              </ul>
+
+              <div class="service-footer">
+                <a href="https://www.mobby.online/" target="_blank" rel="noopener noreferrer" class="service-link">
+                  公式サイトを見る <span aria-hidden="true">↗</span>
+                </a>
+                <span class="service-domain">mobby.online</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Trust & Operating Principles -->
+    <section class="section" id="trust">
+      <div class="container section-layout">
+        <header class="section-aside reveal">
+          <span class="section-num">05</span>
+          <p class="section-en">Commitment</p>
+          <h2 class="section-title">サービス運営における<br />3つの約束</h2>
+          <p class="section-desc">
+            これから新しく公開するサービスも含め、利用者の方に安心して使っていただくための基準です。
+          </p>
+        </header>
+
+        <div class="section-body">
+          <div class="trust-list">
+            <article class="trust-item reveal">
+              <div class="trust-num">01</div>
+              <div class="trust-content">
+                <h3>プライバシーと安全性を最優先に設計する</h3>
+                <p>
+                  住所非公開でやり取りできる中継構造、運営による内容審査、広告や不要なトラッキングを置かないアプリ設計など、使う人の心理的安全と個人情報の保護を機能仕様の段階から組み込みます。
+                </p>
+              </div>
+            </article>
+
+            <article class="trust-item reveal">
+              <div class="trust-num">02</div>
+              <div class="trust-content">
+                <h3>透明性のある運営主体と規約を明示する</h3>
+                <p>
+                  MAORA株式会社として運営するサービスと、個人（屋号：モビー）として運営するサービスを明確に区分し、利用規約・プライバシーポリシー・特定商取引法に基づく表記および問い合わせ窓口を整えたうえで公開します。
+                </p>
+              </div>
+            </article>
+
+            <article class="trust-item reveal">
+              <div class="trust-num">03</div>
+              <div class="trust-content">
+                <h3>つくり手の顔と言葉を開いたまま、誠実に続ける</h3>
+                <p>
+                  短期的な数字のために不安や射幸心を煽る仕組みはつくらず、「なぜこのサービスをつくるのか」という背景と思想をnote等で言語化し続けます。フィードバックを受け取りながら、長く信頼されるプロダクトへ育てます。
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 Career / Timeline -->
+    <section class="section section--tinted" id="career">
+      <div class="container section-layout">
+        <header class="section-aside reveal">
+          <span class="section-num">06</span>
+          <p class="section-en">Biography</p>
+          <h2 class="section-title">経歴</h2>
+          <p class="section-desc">
+            2020年ごろからのLLM研究、学生時代の起業と撤退を経て、コンサルティング実務とAI駆動の事業開発へ。
+          </p>
+        </header>
+
+        <div class="section-body">
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <div class="timeline-date">2020年ごろ〜</div>
+              <div class="timeline-content">
+                <h3>LLMに関する論文の読み込みに没頭</h3>
+                <p>
+                  大規模言語モデル（LLM）に関する論文を読み込むことにはまり、AIの原理と最新動向を継続的に探求。後のAI駆動開発や自動化システム構築の土台となる。
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-date">東京理科大学 在学中</div>
+              <div class="timeline-content">
+                <h3>友人と営業代行会社を起業、のち事業を畳む決断</h3>
+                <p>
+                  大学在学中に友人と営業代行会社を立ち上げ、事業づくりと営業の現場を経験。実績を積むなかで「もっと本質的に意味のある価値を自分の手で生み出したい」と考え、一度会社を畳んで原点を見つめ直す。
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-date">2025.12</div>
+              <div class="timeline-content">
+                <h3>個人でのプロダクト開発（屋号：<span class="nowrap">モビー</span>）を開始</h3>
+                <p>
+                  「便利だから」「売れそうだから」ではなく、「なぜ？」を起点にものづくりをスタート。AIを駆使して開発・営業・マーケティングを一貫して進め、Mobby・モビー診断・matsuruなどを展開。
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-date">2026.03</div>
+              <div class="timeline-content">
+                <h3>東京理科大学 卒業</h3>
+                <p>
+                  大学を卒業。学生時代の起業と個人開発、LLMの探求を通じて培った問いと実践力を次のフェーズへ。
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-date">2026</div>
+              <div class="timeline-content">
+                <h3>日系コンサルティングファームへ入社</h3>
+                <p>
+                  大学卒業後、日系コンサルティングファームに就職。構造的な課題解決や事業設計のアプローチを実務の現場で実践。
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-date">2026.10</div>
+              <div class="timeline-content">
+                <h3>MAORA株式会社を共同設立、新規事業開発責任者 兼 AI戦略責任者に就任</h3>
+                <p>
+                  「可能性は、『間』にある。」を掲げるMAORA株式会社をCo-Founderとして共同設立。新規事業開発責任者 兼 AI戦略責任者として、OshiPonteやこころの占い便りなどの事業推進とAI戦略を牽引。
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item timeline-item--current reveal">
+              <div class="timeline-date">現在</div>
+              <div class="timeline-content">
+                <h3>AIを駆使し、法人・個人の両輪で新サービスを継続的にローンチ</h3>
+                <p>
+                  営業全自動システムやTikTok運用全自動システムなども自ら構築・活用しながら、AI時代にも人間の根源的な欲求に寄り添うプロダクトを企画・開発・運営しています。
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 Writing / Note -->
+    <section class="section" id="writing">
+      <div class="container section-layout">
+        <header class="section-aside reveal">
+          <span class="section-num">07</span>
+          <p class="section-en">Writing</p>
+          <h2 class="section-title">note・<br />思考の記録</h2>
+          <p class="section-desc">
+            なぜこの領域でサービスをつくるのか。AI時代の未来観やプロダクトの背景を自分の言葉で残しています。
+          </p>
+          <a href="https://note.com/mobby_sh" target="_blank" rel="noopener noreferrer" class="aside-link">
+            note一覧を見る（@mobby_sh） <span aria-hidden="true">↗</span>
+          </a>
+        </header>
+
+        <div class="section-body">
+          <div class="article-list">
+            <a href="https://note.com/mobby_sh/n/nd9173014ea83" target="_blank" rel="noopener noreferrer" class="article-card reveal">
+              <div class="article-meta">
+                <time datetime="2026-12-15">2026.12.15</time>
+                <span class="article-tag">事業思想・推し活コミュニティ</span>
+              </div>
+              <h3 class="article-title">半年前に書いた文章だが残しとこう（なぜ今、推し活コミュニティなのか）</h3>
+              <p class="article-excerpt">
+                AIによって物や情報の価値が圧縮される時代でも、帰属・承認・アイデンティティ・因果性といった人間の根源的欲求は残る。感情を売るのではなく守り循環させる「界隈OS」としての事業観を綴った記録。
+              </p>
+              <span class="article-more">記事を読む <span aria-hidden="true">↗</span></span>
+            </a>
+
+            <a href="https://note.com/mobby_sh/n/n274bf08eaf50" target="_blank" rel="noopener noreferrer" class="article-card reveal">
+              <div class="article-meta">
+                <time datetime="2026-12-15">2026.12.15</time>
+                <span class="article-tag">AI時代の未来予想</span>
+              </div>
+              <h3 class="article-title">予想-よくある話だが</h3>
+              <p class="article-excerpt">
+                Computer Useと音声インターフェース、そしてロボットの普及によって生活の不便が解消された先で、人は「何のために生きるのか」「誰とどこに属するのか」を問い直す。現代のコミュニティと推し活が担う意味についての考察。
+              </p>
+              <span class="article-more">記事を読む <span aria-hidden="true">↗</span></span>
+            </a>
+
+            <a href="https://note.com/mobby_sh/n/n25649d2faeaf" target="_blank" rel="noopener noreferrer" class="article-card reveal">
+              <div class="article-meta">
+                <time datetime="2026-12-13">2026.12.13</time>
+                <span class="article-tag">プロダクト紹介・matsuru</span>
+              </div>
+              <h3 class="article-title">ライブの帰り道に、何を残す？ 推し活アプリ『matsuru（マツル）』の使い方</h3>
+              <p class="article-excerpt">
+                チェキや写真に写っていない「あの日のひと言」を残し、自分だけの祭壇としてホームに飾る。年ごとに保管し振り返れるiPhoneアプリ『matsuru』に込めた体験設計の紹介。
+              </p>
+              <span class="article-more">記事を読む <span aria-hidden="true">↗</span></span>
+            </a>
+
+            <a href="https://note.com/mobby_sh/n/n9cc67c77b235" target="_blank" rel="noopener noreferrer" class="article-card reveal">
+              <div class="article-meta">
+                <time datetime="2026-01-25">2026.01.25</time>
+                <span class="article-tag">ものづくりの原点</span>
+              </div>
+              <h3 class="article-title">大学生が、思い出を“5枚だけ残せる”プロダクトを本気で作った理由</h3>
+              <p class="article-excerpt">
+                思い出は量ではなく密度。「便利だから」「売れそうだから」ではなく、「あなたにとって残す価値のある瞬間は何か」という問いから始めたMobbyの原点。
+              </p>
+              <span class="article-more">記事を読む <span aria-hidden="true">↗</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 Contact & Links -->
+    <section class="section section--tinted" id="contact">
+      <div class="container section-layout">
+        <header class="section-aside reveal">
+          <span class="section-num">08</span>
+          <p class="section-en">Contact &amp; Links</p>
+          <h2 class="section-title">お問い合わせ・<br />公式リンク</h2>
+          <p class="section-desc">
+            サービスのご利用に関するご質問や、AI活用・新規事業の協業等のご相談はこちらからご連絡ください。
+          </p>
+        </header>
+
+        <div class="section-body">
+          <div class="contact-grid">
+            <div class="contact-card reveal">
+              <p class="contact-kicker">FOR PERSONAL SERVICES / SUPPORT</p>
+              <h3 class="contact-title">個人サービス・全般のお問い合わせ</h3>
+              <p class="contact-text">
+                matsuru・モビー診断など個人運営サービスに関するお問い合わせやご意見は、以下のメールアドレスまでご連絡ください。
+              </p>
+              <div class="email-box">
+                <a href="mailto:info@mobby.online" class="email-address">info@mobby.online</a>
+                <button type="button" class="copy-btn" data-copy="info@mobby.online" aria-label="メールアドレスをコピー">
+                  コピー
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-card reveal">
+              <p class="contact-kicker">FOR BUSINESS / AI STRATEGY</p>
+              <h3 class="contact-title">法人での事業相談・協業のご提案</h3>
+              <p class="contact-text">
+                OshiPonte・こころの占い便り、およびMAORA株式会社での新規事業・AI活用に関するご相談は法人窓口より承っています。
+              </p>
+              <a href="https://www.maora.co.jp/#contact" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                MAORA株式会社 お問い合わせへ <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="link-strip reveal" aria-label="公式外部リンク一覧">
+            <a href="https://www.maora.co.jp/" target="_blank" rel="noopener noreferrer" class="link-chip">
+              <span class="link-chip-label">Corporate</span>
+              <span class="link-chip-value">MAORA株式会社 ↗</span>
+            </a>
+            <a href="https://note.com/mobby_sh" target="_blank" rel="noopener noreferrer" class="link-chip">
+              <span class="link-chip-label">Writing</span>
+              <span class="link-chip-value">note (@mobby_sh) ↗</span>
+            </a>
+            <a href="https://github.com/shunpei1130" target="_blank" rel="noopener noreferrer" class="link-chip">
+              <span class="link-chip-label">Code</span>
+              <span class="link-chip-value">GitHub (@shunpei1130) ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-brand">長谷川 峻平 <span>/ Shunpei Hasegawa</span></p>
+        <p class="footer-copy">© 2026 Shunpei Hasegawa. All rights reserved.</p>
+      </div>
+      <div class="footer-right">
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification for clipboard copy -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    メールアドレスをコピーしました
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
